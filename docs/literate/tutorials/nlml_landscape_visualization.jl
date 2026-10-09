@@ -144,7 +144,7 @@ nlml_standard = compute_nlml_landscape(
     log_lengthscale_range,
     log_scale_range,
     "Standard GP",
-)
+);
 
 nlml_gradient = compute_nlml_landscape(
     gradient_model,
@@ -153,7 +153,7 @@ nlml_gradient = compute_nlml_landscape(
     log_lengthscale_range,
     log_scale_range,
     "Gradient GP",
-)
+);
 
 # This provides a 100x100 grid of NLML values for each model type. 
 
@@ -201,10 +201,10 @@ println( # hide
 println("  NLML: $(round(opt_gradient.nlml, digits=3))") # hide
 
 function create_contour_plot( # hide
-    nlml_values,
-    log_ls_range,
-    log_scale_range,
-    title_str,
+    nlml_values, # hide
+    log_ls_range, # hide
+    log_scale_range, # hide
+    title_str, # hide
     optimal_params=nothing, # hide
 ) # hide
     p = contourf( # hide
@@ -230,7 +230,7 @@ function create_contour_plot( # hide
             markersize=8, # hide
             markershape=:star, # hide
             label="Optimal", # hide
-            legend=:bottomright,
+            legend=:bottomright, # hide
         ) # hide
     end # hide
 
